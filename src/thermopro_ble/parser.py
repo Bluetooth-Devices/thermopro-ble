@@ -204,6 +204,12 @@ class ThermoProBluetoothDeviceData(BluetoothData):
             )
             return
 
+        if data_length == 6 and name.startswith(("TP96", "TP97")):
+            # Some TP960R boosters advertise a 6-byte frame that is only their
+            # own MAC address, reversed. It carries no probe data.
+            _LOGGER.debug("No probe data in advertisement: %s", data)
+            return
+
         # TP349, TP357S, TP397, TP393 and TP59 all share the same frame format
         if data_length >= 6 and name.startswith(("TP3", "TP59")):
             # battery value is represented by the lower two bits of byte 4

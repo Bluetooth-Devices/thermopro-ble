@@ -1,5 +1,7 @@
+import logging
 from uuid import UUID
 
+import pytest
 from bleak.backends.device import BLEDevice
 from bluetooth_data_tools import monotonic_time_coarse
 from bluetooth_sensor_state_data import SensorUpdate
@@ -2205,6 +2207,56 @@ def test_parser_error_2() -> None:
         devices={},
         entity_descriptions={},
         entity_values={},
+        binary_entity_descriptions={},
+        binary_entity_values={},
+        events={},
+    )
+
+
+# Captured from a TP960R booster: the 6-byte payload is just the reversed
+# MAC address (68:A0:00:00:56:19), with no probe readings.
+TP960R_ADDRESS_ONLY = make_bluetooth_service_info(
+    name="TP960R",
+    manufacturer_data={22041: b"\x00\x00\xa0h"},
+    service_uuids=[],
+    address="68:A0:00:00:56:19",
+    rssi=-48,
+    service_data={},
+    source="local",
+    raw=b"\x02\x01\x06\x07\tTP960R\x07\xff\x19V\x00\x00\xa0h",
+)
+
+
+def test_tp960r_address_only_advertisement(caplog: pytest.LogCaptureFixture) -> None:
+    parser = ThermoProBluetoothDeviceData()
+    with caplog.at_level(logging.ERROR):
+        update = parser.update(TP960R_ADDRESS_ONLY)
+    assert "Error parsing data" not in caplog.text
+    assert update == SensorUpdate(
+        title="TP960R 5619",
+        devices={
+            None: SensorDeviceInfo(
+                name="TP960R",
+                model="TP960R",
+                manufacturer="ThermoPro",
+                sw_version=None,
+                hw_version=None,
+            )
+        },
+        entity_descriptions={
+            DeviceKey(key="signal_strength", device_id=None): SensorDescription(
+                device_key=DeviceKey(key="signal_strength", device_id=None),
+                device_class=SensorDeviceClass.SIGNAL_STRENGTH,
+                native_unit_of_measurement=Units.SIGNAL_STRENGTH_DECIBELS_MILLIWATT,
+            ),
+        },
+        entity_values={
+            DeviceKey(key="signal_strength", device_id=None): SensorValue(
+                device_key=DeviceKey(key="signal_strength", device_id=None),
+                name="Signal Strength",
+                native_value=-48,
+            ),
+        },
         binary_entity_descriptions={},
         binary_entity_values={},
         events={},
