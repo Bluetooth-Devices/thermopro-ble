@@ -126,24 +126,24 @@ docs = ["Sphinx (>=8.1.3,<9)", "myst-parser (>=4.0.1,<4.1)", "sphinx-rtd-theme (
 
 [[package]]
 name = "bluetooth-auto-recovery"
-version = "1.6.4"
-description = "Recover bluetooth adapters that are in an stuck state"
+version = "1.7.2"
+description = "Recover bluetooth adapters that are in a stuck state"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "bluetooth_auto_recovery-1.6.4-py3-none-any.whl", hash = "sha256:39485c41e17a2d4887c1fbf04b4e2fd37f0f3c7898db388753e026ca3addf055"},
-    {file = "bluetooth_auto_recovery-1.6.4.tar.gz", hash = "sha256:c69a9f3b5e00239ab005d808aa5e7afa3c36a82f86e9531b6c7682bde1bc3ecc"},
+    {file = "bluetooth_auto_recovery-1.7.2-py3-none-any.whl", hash = "sha256:f9ee4b4f9fe81dc852cee76e5db3c1c119475ec66ced6ee107c687a974f41ab0"},
+    {file = "bluetooth_auto_recovery-1.7.2.tar.gz", hash = "sha256:0f889894d72a9df8ee9a9397b5b501021fc8276526b5eed9c4f37b245c1e8846"},
 ]
 
 [package.dependencies]
-bluetooth-adapters = ">=0.16.0"
+bluetooth-adapters = ">=2.4.0"
 btsocket = ">=0.2.0"
 PyRIC = ">=0.1.6.3"
-usb-devices = ">=0.4.1"
+usb-devices = ">=0.5.1"
 
 [package.extras]
-docs = ["Sphinx (>=5,<8)", "myst-parser (>=0.18,<3.1)", "sphinx-rtd-theme (>=1,<4)"]
+docs = ["Sphinx (>=8.1.3,<9)", "myst-parser (>=4.0.1,<4.1)", "sphinx-rtd-theme (>=3.1.0,<4)"]
 
 [[package]]
 name = "bluetooth-data-tools"
@@ -245,19 +245,19 @@ docs = ["Sphinx (>=5,<9)", "myst-parser (>=0.18,<4.1)", "sphinx-rtd-theme (>=1,<
 
 [[package]]
 name = "btsocket"
-version = "0.3.0"
+version = "0.3.1"
 description = "Python library for BlueZ Bluetooth Management API"
 optional = false
 python-versions = "*"
 groups = ["main"]
 files = [
-    {file = "btsocket-0.3.0-py2.py3-none-any.whl", hash = "sha256:949821c1b580a88e73804ad610f5173d6ae258e7b4e389da4f94d614344f1a9c"},
-    {file = "btsocket-0.3.0.tar.gz", hash = "sha256:7ea495de0ff883f0d9f8eea59c72ca7fed492994df668fe476b84d814a147a0d"},
+    {file = "btsocket-0.3.1-py2.py3-none-any.whl", hash = "sha256:77d51729e5f40eb063321df55cc6d67faaa98ce511f28cf96d49a7df4637ed2b"},
+    {file = "btsocket-0.3.1.tar.gz", hash = "sha256:d2ef2c24eea2488136162aa2935f2e421dd4b65dcb2d22fc34c46a2ad445a5c2"},
 ]
 
 [package.extras]
-dev = ["bumpversion", "coverage", "pycodestyle", "pygments", "sphinx", "sphinx-rtd-theme", "twine"]
-docs = ["pygments", "sphinx", "sphinx-rtd-theme"]
+dev = ["bumpversion", "coverage", "pycodestyle", "pygments", "sphinx", "sphinx_rtd_theme", "twine"]
+docs = ["pygments", "sphinx", "sphinx_rtd_theme"]
 rel = ["bumpversion", "twine"]
 test = ["coverage", "pycodestyle"]
 
@@ -732,82 +732,83 @@ files = [
 
 [[package]]
 name = "habluetooth"
-version = "7.2.0"
+version = "10.0.1"
 description = "High availability Bluetooth"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "habluetooth-7.2.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:c1407efa9b1986067e3093b3a1a40a3517a762f866096e8d24e3be9be1662892"},
-    {file = "habluetooth-7.2.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:08a8fb2f0281e476d3c3a53bc184070f3c5375b0df383b491ce9a55808b777c7"},
-    {file = "habluetooth-7.2.0-cp311-cp311-manylinux2014_armv7l.manylinux_2_17_armv7l.manylinux_2_31_armv7l.whl", hash = "sha256:e1d229a521eab0af34c5236b52bfe37436b502423a1d762bfd3908e722832931"},
-    {file = "habluetooth-7.2.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:0f10fa2d4119dc447e5c3a807c29a60f339b1e8a85e35f782d5659ab7329442e"},
-    {file = "habluetooth-7.2.0-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:e9e36173b5236aa4c2948bb4694a5802222a96cb328411cc0cb3d8d89a16f783"},
-    {file = "habluetooth-7.2.0-cp311-cp311-musllinux_1_2_armv7l.whl", hash = "sha256:f3c12c0b3a8ca1888b7676d5af50ef91a91114168dffd1ff90b2fc885832f153"},
-    {file = "habluetooth-7.2.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:f891a37fbafffba97567ddb92cf3b0f42f1abe4beb985b68fab60423ecf12e66"},
-    {file = "habluetooth-7.2.0-cp311-cp311-win32.whl", hash = "sha256:bf43c16c0ba73ed4c878f8de2a1a5b97f6ab9001cba5b53271473ee7751f39f0"},
-    {file = "habluetooth-7.2.0-cp311-cp311-win_amd64.whl", hash = "sha256:f7c35f33d1b6263dbadb8387819f3e44bc9fa78fcbdc4305c79cbca76ed5ccd3"},
-    {file = "habluetooth-7.2.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:1643b180c5ee3e9bd7591dc371913db839cb1f805acf181ebe68e725892e5cd5"},
-    {file = "habluetooth-7.2.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:86e86cae9501753ad6b755064cb3204ed7e83881fea1777e66eead1f1d002509"},
-    {file = "habluetooth-7.2.0-cp312-cp312-manylinux2014_armv7l.manylinux_2_17_armv7l.manylinux_2_31_armv7l.whl", hash = "sha256:7f02b63e177d7ec88ec0bcd390939d4f6899b4c81e4c36eb6dbbc95a8268df03"},
-    {file = "habluetooth-7.2.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:04e9a7d4c57f11ef3ac2099bd8a779b87f131099dbe47092d5df49c48d71b894"},
-    {file = "habluetooth-7.2.0-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:034e2524a9b4af245343179aee33265c0945edcdec9df32c7400df794daaa77e"},
-    {file = "habluetooth-7.2.0-cp312-cp312-musllinux_1_2_armv7l.whl", hash = "sha256:ed9dffd8ba0b33b5a10751406f4c76c09c1e7ea93319d3459c73f9ea9e4f72f5"},
-    {file = "habluetooth-7.2.0-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:c6541fe0236df4dbb57cb1dcad3efffba21172b905cea2df733f3f3eb6ab9e10"},
-    {file = "habluetooth-7.2.0-cp312-cp312-win32.whl", hash = "sha256:c0bb73f7966ffe256a871abb02c61e8f51d2045f89df9dfdff4f5d87e63a1870"},
-    {file = "habluetooth-7.2.0-cp312-cp312-win_amd64.whl", hash = "sha256:13e5cec91da7ad83d732a1c8814b690a32f2d8b9d7117bb7058b5833bb778202"},
-    {file = "habluetooth-7.2.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:189941075d8f4196e3e3636630dbcaaa893378e19bae9dfb8ccf8cc2bf79dadf"},
-    {file = "habluetooth-7.2.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:4151da9e5b5ae9b14ca9b86b4ef2798403ff8d8340fb0f72982ebf24a246e781"},
-    {file = "habluetooth-7.2.0-cp313-cp313-manylinux2014_armv7l.manylinux_2_17_armv7l.manylinux_2_31_armv7l.whl", hash = "sha256:12f8d7806341dc34c6c04d1a86f1d0b2d03464a55af30d76af1ff77bc8495350"},
-    {file = "habluetooth-7.2.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:17facc87d335c5783697935e5be44d1178a46bbb6f3020328613dfc229dc5880"},
-    {file = "habluetooth-7.2.0-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:c3abb4c2e2d0c06ac49a648f2898f54eb7b60744f304364e09d295bfd84016aa"},
-    {file = "habluetooth-7.2.0-cp313-cp313-musllinux_1_2_armv7l.whl", hash = "sha256:de4f2de268c17b1ea0ca1d749e96fce16801672fce6fccffb9551f8010a7efa9"},
-    {file = "habluetooth-7.2.0-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:686e12d9ad1500a3a8793f740333165baf94d60d37f1ad8138ea3bc7a8f53a61"},
-    {file = "habluetooth-7.2.0-cp313-cp313-win32.whl", hash = "sha256:c3cb8982d18dd3137284ccaa8681780ad5afb527e3e1b0492f7c1996e58ec900"},
-    {file = "habluetooth-7.2.0-cp313-cp313-win_amd64.whl", hash = "sha256:d343f8612cec3ccea65fadf599d1e4fc55031789ae7dbf0102b3e7f6a93e773b"},
-    {file = "habluetooth-7.2.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:81761746cf4bdf402312f95e512acc72af8c50217aecbbd970f164e885ca47dd"},
-    {file = "habluetooth-7.2.0-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:3b052ad2d9d031c3cdead44a8ba0506eb0583228188d888e3452f454fd9fea9b"},
-    {file = "habluetooth-7.2.0-cp314-cp314-manylinux2014_armv7l.manylinux_2_17_armv7l.manylinux_2_31_armv7l.whl", hash = "sha256:e399504e69b4e98d4478e5b8d6373a451c82bc63ec36c09cbb7e1c8f907f1def"},
-    {file = "habluetooth-7.2.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:7e492e4b25974a083e23f29d4de7072c23190050dd9accb7602776b4d5f16ae0"},
-    {file = "habluetooth-7.2.0-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:4c091d100adb4b5a8c301ebc9338181e85b0aeb24aeaacdcf3c42cc1805b747b"},
-    {file = "habluetooth-7.2.0-cp314-cp314-musllinux_1_2_armv7l.whl", hash = "sha256:a605b1dc9c10932764490eb6074b199a93efc262f94dfd85e7ef18f1afed03c4"},
-    {file = "habluetooth-7.2.0-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:37f519730e5de4e6ddd17b9215de83b7c03e3dbaaec04e401d61bb1de6c1a498"},
-    {file = "habluetooth-7.2.0-cp314-cp314-win32.whl", hash = "sha256:c2c4df9691384687172830ec46d9d7a64eea11ed0c74091a7265e095801270d9"},
-    {file = "habluetooth-7.2.0-cp314-cp314-win_amd64.whl", hash = "sha256:76bc340fe333f85661065ab1948a315a06e24b339587631befe0d3ea54b11c18"},
-    {file = "habluetooth-7.2.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:a8033f90495b1ba3c65f126aac8342edbc977603baf58a7eaf6f47f405f30b04"},
-    {file = "habluetooth-7.2.0-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:deea933045b6fd987bac8519af0a851207537a36d5e767bad8734df52867e918"},
-    {file = "habluetooth-7.2.0-cp314-cp314t-manylinux2014_armv7l.manylinux_2_17_armv7l.manylinux_2_31_armv7l.whl", hash = "sha256:999180104de9bea7eed2af4284c2f3f4102c3065092a59e7b8f19992f71cf2a9"},
-    {file = "habluetooth-7.2.0-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:796b77ce29da42349448327160a482798426afceeceedc891e37f79022f2d239"},
-    {file = "habluetooth-7.2.0-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:295bdcc1c758e30c303b728790dddb6c1b9434f09c40318b7eb8f2146c46a924"},
-    {file = "habluetooth-7.2.0-cp314-cp314t-musllinux_1_2_armv7l.whl", hash = "sha256:90e866cb81e28f1acf9225a16352e5e212d79d0f1c0e7a1602192d64682eddc3"},
-    {file = "habluetooth-7.2.0-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:7980a2b3fa0096a3db01efd1482bd9be60f16e889a4e9ee2e570141ae0eef332"},
-    {file = "habluetooth-7.2.0-cp314-cp314t-win32.whl", hash = "sha256:4783c8512444dea270edde351d9b37bd261e6eb2ca133073df8dab42ebacc43f"},
-    {file = "habluetooth-7.2.0-cp314-cp314t-win_amd64.whl", hash = "sha256:bc685a94e140e997708b32ea4290c518770377ff63e11e59ab02bf05659dfcd3"},
-    {file = "habluetooth-7.2.0-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:5ea7b00313b7f09824764d5eae26368d7553b538467a47668cc56a5f874f2d94"},
-    {file = "habluetooth-7.2.0-cp315-cp315-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:746434f5819c51c231b3d89a69f60cad4445c962d9443317ac6c66d4e3225f92"},
-    {file = "habluetooth-7.2.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:ff54f1a4bb92917aa16943812a1ec70afa9e3535518f739da8baea80f3eeadad"},
-    {file = "habluetooth-7.2.0-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:d77e5c131f133f26f1de1593f527fee219392f696c8cbe7b193d8a05e380966b"},
-    {file = "habluetooth-7.2.0-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:f6eeb85c24cd44ef86f6c7cd8b89e2c68512d130098e98ed2d45ac2ee270590d"},
-    {file = "habluetooth-7.2.0-cp315-cp315-win32.whl", hash = "sha256:af05f92e968fe880dc65ce2365cffafe226499c2e2e3987c4974b094ad053b43"},
-    {file = "habluetooth-7.2.0-cp315-cp315-win_amd64.whl", hash = "sha256:2fd90a88a393641bba925196a19fd7bc8fe40a0b9a9c2ada122c35db09f63033"},
-    {file = "habluetooth-7.2.0-cp315-cp315t-macosx_11_0_arm64.whl", hash = "sha256:aaf62d6e126dcf2cf4deb2a55b43e49724d9cdd28b0cc79c7618540dac1e11c8"},
-    {file = "habluetooth-7.2.0-cp315-cp315t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:f7ea73a9f3a9c43dc4decce32029eaaf4d48999ef0785957c685c2ee56dcfc88"},
-    {file = "habluetooth-7.2.0-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:3fe4be3672205b4429a8d45f84e7d56942c0557312eecce00d4bc52fd7c7a409"},
-    {file = "habluetooth-7.2.0-cp315-cp315t-musllinux_1_2_aarch64.whl", hash = "sha256:19cf4ab6f9947913b865bb18bd587af91de74a0b1a37cb138776e2a4423f63c2"},
-    {file = "habluetooth-7.2.0-cp315-cp315t-musllinux_1_2_x86_64.whl", hash = "sha256:dad384a13858e1ed178100bb726d78decbeefe30ca732a61fabf346b5b7cfa3c"},
-    {file = "habluetooth-7.2.0-cp315-cp315t-win32.whl", hash = "sha256:9fbfa42acd733d9e38e7bf75d2ad5aa66db9305f1e3c8fcf4a72a89fc8dd1b44"},
-    {file = "habluetooth-7.2.0-cp315-cp315t-win_amd64.whl", hash = "sha256:93b17240bf3c833b422a893242018cccb3efd6a339be08414a18fe82fad68c7c"},
-    {file = "habluetooth-7.2.0.tar.gz", hash = "sha256:775dc35574e6ac9110664d1e5de64c2595cb467260a20a47e5ce64a413a6131f"},
+    {file = "habluetooth-10.0.1-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:722152308143b435af0b5e403326b103658bb6da04e49cf3bc42458c14101109"},
+    {file = "habluetooth-10.0.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:5bdf3027bd71beff1615fb6d75c2bd6ccccf80f27bf6c84bb4561f3d0873138d"},
+    {file = "habluetooth-10.0.1-cp311-cp311-manylinux2014_armv7l.manylinux_2_17_armv7l.manylinux_2_31_armv7l.whl", hash = "sha256:ca0c9db088d91ed62ab9a6dafafcb319034e056674b75d71a6cd8c4c1d5a8d77"},
+    {file = "habluetooth-10.0.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:e462107540cdadab0d46dfca7ea56bdd02f22d2b54f3afb3f44cbb42579460d4"},
+    {file = "habluetooth-10.0.1-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:2a545ba0bfb8d1128b0c204840b541ec73bd28d41701d56d2b33ee067c1b7d15"},
+    {file = "habluetooth-10.0.1-cp311-cp311-musllinux_1_2_armv7l.whl", hash = "sha256:fb98cb3668034d149b7fd6a06b8b865e602dfe43b6d11dc424bdf28a567a9413"},
+    {file = "habluetooth-10.0.1-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:533851d9d2f57ae34aa132f32c76748113f33c00eaa521f58a3a345e5fc59789"},
+    {file = "habluetooth-10.0.1-cp311-cp311-win32.whl", hash = "sha256:fc93b28194c3fdbaa55440b2a440a7dc673b84ee6f02faee9c1dda2552391c41"},
+    {file = "habluetooth-10.0.1-cp311-cp311-win_amd64.whl", hash = "sha256:af13b470e8fcc2b9742eac242fbbaf6397977f67a888958b06d4df2e36158757"},
+    {file = "habluetooth-10.0.1-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:0dad1c1dfe4fa8156705f6d90145bfe248e4c6425e16885db0e2cff72a1a8627"},
+    {file = "habluetooth-10.0.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:f6c17ab838fcdc4b40440de9d331bd449949a5aa49e931713b190834024f0b52"},
+    {file = "habluetooth-10.0.1-cp312-cp312-manylinux2014_armv7l.manylinux_2_17_armv7l.manylinux_2_31_armv7l.whl", hash = "sha256:bd02cc5a4b3acdfe0655e07a4b7e34bf7cc5047fffd833171aa5edce27458898"},
+    {file = "habluetooth-10.0.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:1f1ce5c12fcbb5aafaf9ca625be24bf1924b7a99ffc2b81cc94ec1363364ee42"},
+    {file = "habluetooth-10.0.1-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:576da44de55f4e69d39e490ee13b4e27d93d415e5a0b0f50394f29ff11dafe66"},
+    {file = "habluetooth-10.0.1-cp312-cp312-musllinux_1_2_armv7l.whl", hash = "sha256:fbb6fd853f61866cd84a84ff0e2abfa495590f1802f3a6cd02467279688e3281"},
+    {file = "habluetooth-10.0.1-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:99e3729b6e44641a1b22a521b9b4c505f2e84ea964a1ca52e436bbf30817852e"},
+    {file = "habluetooth-10.0.1-cp312-cp312-win32.whl", hash = "sha256:313b02e4eb1774afba13cfeadcd7df8e2cdf1149c1ca198d5f52dad17abd7612"},
+    {file = "habluetooth-10.0.1-cp312-cp312-win_amd64.whl", hash = "sha256:da04aa721f0a8afd547db690c7b99b27d223a01ec86319e7804ce340efc3a7a5"},
+    {file = "habluetooth-10.0.1-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:448e2885bbd7ed1ce8987449b630913b090479c8ea336983b710543e7a18d7f7"},
+    {file = "habluetooth-10.0.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:9db28d5451b5c272ff3e4a228bda34e7a1d5048d69e5811002b44e6e9aef56c4"},
+    {file = "habluetooth-10.0.1-cp313-cp313-manylinux2014_armv7l.manylinux_2_17_armv7l.manylinux_2_31_armv7l.whl", hash = "sha256:683ca6c573329b32a51a1897f1985e67612c783ee29465a9f9fa24951a5d1fce"},
+    {file = "habluetooth-10.0.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:5c4b63c5baf92894c8737db51431d73562532568b6d62ec5634b852fc3f3f511"},
+    {file = "habluetooth-10.0.1-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:6c3999ce76ad2da21aec1e5c8427663531d831c81e305ffe539c83612a345bdf"},
+    {file = "habluetooth-10.0.1-cp313-cp313-musllinux_1_2_armv7l.whl", hash = "sha256:8cbf0b9d8d6ba289f01e4ca8ac0dbaf024a3dd061ed8a580da9b5dec4e3b724f"},
+    {file = "habluetooth-10.0.1-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:8021c9fb40c43c0f7e91fa7a0ef8e5a910160e5b5797b8ab6e9af5ff399126e6"},
+    {file = "habluetooth-10.0.1-cp313-cp313-win32.whl", hash = "sha256:2835287f05a77ef52e634437ee9323f1a08e37a94ac05a0a9a7b034a386f46f7"},
+    {file = "habluetooth-10.0.1-cp313-cp313-win_amd64.whl", hash = "sha256:b72c5afb4dd9c22fef60f1eb68b2ee4c62281710d40f358ddda9c96dfcf3ccf1"},
+    {file = "habluetooth-10.0.1-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:3d67c7e9f58e75d21e2f9657068add26a1547e2badd6f60e92d6d7c3f81faaba"},
+    {file = "habluetooth-10.0.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:e7f94f7ef91c10426b06d71f4938eb3c1a6cee18ccf0aeca54bcc346d467ce7e"},
+    {file = "habluetooth-10.0.1-cp314-cp314-manylinux2014_armv7l.manylinux_2_17_armv7l.manylinux_2_31_armv7l.whl", hash = "sha256:fc77cd62af24e658c08158f254390863ef1445697579e05fbc927083d92b057d"},
+    {file = "habluetooth-10.0.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:ef0092a7932f26d1eca27ef0f554bc1c7666265a227ab461a4ac820d733e7274"},
+    {file = "habluetooth-10.0.1-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:5c6517698cdea11d9f1e5ee06cb4c0866350723aca874b9027778d9cb13ccd42"},
+    {file = "habluetooth-10.0.1-cp314-cp314-musllinux_1_2_armv7l.whl", hash = "sha256:d320889fd71adb7b04041675885e4f838b1c84006d620de30cf1ac64f5ba94d0"},
+    {file = "habluetooth-10.0.1-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:416ec5e8797f710c36a1f2021db3bc38d4945914732a1c2e3dedeaf968ad89b5"},
+    {file = "habluetooth-10.0.1-cp314-cp314-win32.whl", hash = "sha256:483cff691b4ddcda394b82d648a0f37d52dda812d228b015b0984297c11c508d"},
+    {file = "habluetooth-10.0.1-cp314-cp314-win_amd64.whl", hash = "sha256:f5f3aa4298ba477ad66b6845a56c882f6257fff923cb98b059163addc971e7c2"},
+    {file = "habluetooth-10.0.1-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:016e0dac3211cf1020c965692eddd62f6518cdeebc0bc6c07f8c1af0fcd7394a"},
+    {file = "habluetooth-10.0.1-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:510f3d2be885efde8dbb9c45cefcee95ba1b5d13b991d9d2e26bdebd4c3c9838"},
+    {file = "habluetooth-10.0.1-cp314-cp314t-manylinux2014_armv7l.manylinux_2_17_armv7l.manylinux_2_31_armv7l.whl", hash = "sha256:b478829891bedc950b59c8ec4870af43c09c478f0f79f9d5eb0059d616cd033d"},
+    {file = "habluetooth-10.0.1-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:0a98b3c71022829006335c281f05eccd34bb39171252c238d76defd151e07dfb"},
+    {file = "habluetooth-10.0.1-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:fb773f66e1b3874059acd423ea9803d0e6984794902b5b458c2ed694fc5b1f0d"},
+    {file = "habluetooth-10.0.1-cp314-cp314t-musllinux_1_2_armv7l.whl", hash = "sha256:962936289c22eda6cdfcbfdcdf114328c2c3b6b736aac601eae6af57d7f1d4d0"},
+    {file = "habluetooth-10.0.1-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:8d60639ca6d392e5445ef2444783e5b070304cd0d1b16e248de6a70197bf3904"},
+    {file = "habluetooth-10.0.1-cp314-cp314t-win32.whl", hash = "sha256:8fb5819c01468e166863b03d5d4d312d37696677c7ac19d046e020d5fd4a9294"},
+    {file = "habluetooth-10.0.1-cp314-cp314t-win_amd64.whl", hash = "sha256:c9f9323a000a02746b0bc9d786a525fa9e768db3713d3ba344f34046efd2b32c"},
+    {file = "habluetooth-10.0.1-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:a387ad5a0a7ba2527873bf274588f32775e5ddf2a0f5fe1ec90bab53bfee4492"},
+    {file = "habluetooth-10.0.1-cp315-cp315-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:d3ef8bbdd997b8262b76e3592eb9edac79a90f6f3644149e1df8ecd0749ef23d"},
+    {file = "habluetooth-10.0.1-cp315-cp315-manylinux2014_armv7l.manylinux_2_17_armv7l.manylinux_2_31_armv7l.whl", hash = "sha256:1e29d3e907cb9eba7f089966ccfc8a7e3c29c307cbc50ee53e2af8e7b07cedd8"},
+    {file = "habluetooth-10.0.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:a8b741577cfa54e2f83e5126b3f8efcc668512e1c1c209192dbb539945f6a2d8"},
+    {file = "habluetooth-10.0.1-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:8533572972138f8c5871045790af05f5fa419b9445acd259c80c56b5a124ef9f"},
+    {file = "habluetooth-10.0.1-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:678540a79232f5228caae51dcbb03bd4c2f791dbb5d13ed7768acbf0aa72b704"},
+    {file = "habluetooth-10.0.1-cp315-cp315-win32.whl", hash = "sha256:c8d9d11ac63e28dfa996c2cfee354323e87daa9f8d745cfa15e502c4425d9cc7"},
+    {file = "habluetooth-10.0.1-cp315-cp315-win_amd64.whl", hash = "sha256:8149e09c4c82718d88122e6793a3e0a80fd791d96ab3873c2d92a95f983999be"},
+    {file = "habluetooth-10.0.1-cp315-cp315t-macosx_11_0_arm64.whl", hash = "sha256:e6c74b84bd0f711a9cc4aa02d4533e656d40891c0931854f395c5accbe6220e7"},
+    {file = "habluetooth-10.0.1-cp315-cp315t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:fc9493ff6449a51af29a03bb9ffcb2236d2d456731408193ef4b2c61efe6bd52"},
+    {file = "habluetooth-10.0.1-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:4d07ddba563cdf765a306a595078d4a01d550f28fc87726cc530d2e28e049e36"},
+    {file = "habluetooth-10.0.1-cp315-cp315t-musllinux_1_2_aarch64.whl", hash = "sha256:1fac0ffd8f8d1fbe0e2ba9f42a8ac24b69cbcd9a3a83dfe8b8b5b407a3ba3fbd"},
+    {file = "habluetooth-10.0.1-cp315-cp315t-musllinux_1_2_x86_64.whl", hash = "sha256:efede0416ae860257fe88164792dbbfddbb59cff59269bbf6ca36dc893219031"},
+    {file = "habluetooth-10.0.1-cp315-cp315t-win32.whl", hash = "sha256:025c58b859eb6156f22419bc34f36525e0ce2fe572bc16b5dc0491efccd85ce9"},
+    {file = "habluetooth-10.0.1-cp315-cp315t-win_amd64.whl", hash = "sha256:d192d16d868b1afa3f249098b87587d44be9ee5c5d41099b22bec51bd71795e0"},
+    {file = "habluetooth-10.0.1.tar.gz", hash = "sha256:6beee1200c8846612eddc974e4e3301eccdc72a978f1a4bd50612e6509c94717"},
 ]
 
 [package.dependencies]
 async-interrupt = ">=1.1.1"
-bleak = ">=3.0.2"
+bleak = ">=3.1.0"
 bleak-retry-connector = ">=4.7.1"
 bluetooth-adapters = ">=2.4.0"
-bluetooth-auto-recovery = ">=1.6.4"
+bluetooth-auto-recovery = ">=1.7.2"
 bluetooth-data-tools = ">=1.29.24"
-btsocket = ">=0.3.0"
+btsocket = ">=0.3.1"
 dbus-fast = {version = ">=5.2.0", markers = "platform_system == \"Linux\""}
 
 [[package]]
@@ -1594,14 +1595,14 @@ zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 
 [[package]]
 name = "usb-devices"
-version = "0.4.5"
+version = "0.5.1"
 description = "Tools for mapping, describing, and resetting USB devices"
 optional = false
-python-versions = ">=3.9,<4.0"
+python-versions = "<4.0,>=3.10"
 groups = ["main"]
 files = [
-    {file = "usb_devices-0.4.5-py3-none-any.whl", hash = "sha256:8a415219ef1395e25aa0bddcad484c88edf9673acdeae8a07223ca7222a01dcf"},
-    {file = "usb_devices-0.4.5.tar.gz", hash = "sha256:9b5c7606df2bc791c6c45b7f76244a0cbed83cb6fa4c68791a143c03345e195d"},
+    {file = "usb_devices-0.5.1-py3-none-any.whl", hash = "sha256:e77e7972b5ac6a883b3778b0273d9582c5b8ae847ac78fba3d080dd4a4cc69ad"},
+    {file = "usb_devices-0.5.1.tar.gz", hash = "sha256:8ef45c401490391a3651b3ba748eb213a654ac165be10a0786ab963668c49cc3"},
 ]
 
 [[package]]
